@@ -1,0 +1,14 @@
+.active {
+    font-weight: bold;
+    text-decoration: underline;
+    color: blue;
+    background-color: lightblue;
+    padding: 5px;
+    border-radius: 5px;
+    margin: 5px;
+    transition: all 0.3s ease;
+    &:hover {
+        background-color: darkblue;
+        color: white;
+    }
+}
